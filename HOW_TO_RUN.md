@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## 4. Node'u calistir
 
 ```bash
-python -u run_node.py --node-id node1 --port 7000 --data-offset 0 --data-limit 5000
+python -u script.py --node-id node1 --port 7000 --data-offset 0 --data-limit 5000
 ```
 
 ## 5. Ikinci cihazda calistirma
@@ -34,5 +34,5 @@ Ikinci cihazda ayni adimlari uygulayin, ama farkli `node-id` ve farkli `port`
 kullanin:
 
 ```bash
-python -u run_node.py --node-id node2 --port 7001 --data-offset 5000 --data-limit 5000
+python -u script.py --node-id node2 --port 7001 --data-offset 5000 --data-limit 5000
 ```
